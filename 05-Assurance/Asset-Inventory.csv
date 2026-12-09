@@ -1,0 +1,10 @@
+ID,Asset,Type,Proposed classification,Proposed criticality,Proposed owner,Context,RTO,RPO,Validation status
+A01,Medication formula and research data,Information,Highly confidential,Critical,Chief Scientist,Azure / SQL scenario; verify,TBD,TBD,Unverified
+A02,Microsoft Azure,Cloud platform,Confidential,Critical,IT manager,Cloud hosting,TBD,TBD,Unverified
+A03,Microsoft 365 / SharePoint,SaaS,Confidential,High,IT manager,Collaboration,TBD,TBD,Unverified
+A04,Active Directory,Identity,Restricted,Critical,IT manager,Identity and authentication,TBD,TBD,Unverified
+A05,Supplier A,Supplier SaaS,Highly confidential,Critical,Research owner,Scientific analysis,TBD,TBD,Unverified
+A06,Windows laptops,Endpoint,Confidential,High,IT manager,SOE / Defender,TBD,TBD,Unverified
+A07,Palo Alto firewalls,Network,Restricted,High,Network lead,Network access,TBD,TBD,Unverified
+A08,Qualys,Security tool,Restricted,High,IT manager,Vulnerability scans,TBD,TBD,Unverified
+A09,Backup and recovery service,Service,Highly confidential,Critical,IT manager,Recovery; scope to verify,TBD,TBD,Unverified

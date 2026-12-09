@@ -1,0 +1,11 @@
+ID,Program ID,Control,Test method,Acceptance criteria (proposed),Evidence,Result,Tester,Date
+T01,P04,MFA,Review identity policy and sample interactive logins; test exception paths,All applicable accounts covered; documented exceptions,MFA report and test logs,Not tested,TBD,TBD
+T02,P04,Privileged access,Review admin groups and sample approvals,No routine shared admin; named access approved and logged,Membership and approval exports,Not tested,TBD,TBD
+T03,P05,Vulnerability closure,Sample critical findings against SLA; rescan,At least 95% within approved SLA; exceptions accepted,Qualys and patch records,Not tested,TBD,TBD
+T04,P08,Detection,Generate authorised benign test event; trace alert to ticket,Alert delivered and escalated within approved target,SIEM/MSSP evidence and ticket,Not tested,TBD,TBD
+T05,P07,Incident response,Run tabletop with executives and supplier liaison,"Roles, decisions and communications exercised",Minutes and action log,Not tested,TBD,TBD
+T06,P10,DLP,Use synthetic labelled data in approved test environment,Unauthorised transfer blocked or alerted; legitimate exceptions work,Test results and configuration,Not tested,TBD,TBD
+T07,P06,Supplier assurance,Review supplier remediation and sample supporting evidence,Critical gaps treated or formally accepted,Supplier evidence and decision,Not tested,TBD,TBD
+T08,P13,Recovery,Restore sample critical service and validate data,Approved RTO/RPO and integrity checks met,Restore report,Not tested,TBD,TBD
+T09,P03,Asset inventory,Reconcile sample cloud and endpoint records,All sampled critical assets have owner and classification,Reconciliation report,Not tested,TBD,TBD
+T10,P09,Awareness,Review completion and approved simulations,100% mandatory training; reporting trends reviewed,Training reports,Not tested,TBD,TBD

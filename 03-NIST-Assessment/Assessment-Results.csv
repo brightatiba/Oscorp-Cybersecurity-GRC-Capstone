@@ -1,0 +1,99 @@
+Function,Source workbook row,Rating,Assessment comment,Program ID,Priority,Acceptance evidence,Verification status
+Identify,2,Pass,Laptop inventory exists; confirm coverage of all hardware.,P03,Validate / maintain,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,3,Fail,SaaS and software inventory is missing.,P03,High,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,4,Pass,Network diagrams include cloud; confirm data flows.,P03,Validate / maintain,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,5,Fail,External SaaS and supplier inventory is missing.,P03,High,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,6,Fail,No data classification or criticality process.,P03,High,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,7,Fail,Security responsibilities are assigned to IT but not defined.,P01,Critical,Signed strategy and RACI; monthly committee minutes,Unverified; obtain evidence
+Identify,8,Fail,No supplier security risk process.,P06,High,100% critical suppliers assessed; remediation tracked,Unverified; obtain evidence
+Identify,9,Fail,Applicability not confirmed; assess sector obligations.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,10,Pass,CEO has a clear business strategy.,P01,Validate / maintain,Signed strategy and RACI; monthly committee minutes,Unverified; obtain evidence
+Identify,11,Fail,Critical service dependencies are not documented.,P03,High,100% critical assets recorded with owner and criticality,Unverified; obtain evidence
+Identify,12,Pass,BCP and regular DR testing support resilience.,P13,Validate / maintain,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Identify,13,Fail,Only a generic IT policy exists.,P09,High,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Identify,14,Fail,Security roles are not formally defined.,P01,Critical,Signed strategy and RACI; monthly committee minutes,Unverified; obtain evidence
+Identify,15,Fail,Legal and regulatory obligations have not been confirmed.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,16,Fail,No cyber risk management process.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,17,Fail,Qualys scans are ad hoc; coverage is unclear.,P05,Critical,Monthly scan coverage >=95%; critical issues within approved SLA,Unverified; obtain evidence
+Identify,18,Fail,Threat intelligence process not described.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Identify,19,Fail,No formal threat identification process.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,20,Fail,No cyber risk impact or likelihood assessment.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,21,Fail,No formal cyber risk assessment.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,22,Fail,No documented cyber risk treatment process.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,23,Fail,Risk team focuses on financial risk.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,24,Fail,Cyber risk tolerance is not defined.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Identify,25,Fail,Sector-specific obligations need confirmation.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Protect,2,Fail,AD and complex passwords exist; MFA and access reviews are missing or unconfirmed.,P04,Critical,100% privileged and user MFA coverage; zero routine shared admin accounts,Unverified; obtain evidence
+Protect,3,Pass,"CCTV, vetting and 24/7 facility monitoring are in place.",P12,Validate / maintain,Annual audit and segmentation tests; corrective actions closed,Unverified; obtain evidence
+Protect,4,Fail,VPN exists but MFA is missing.,P04,Critical,100% privileged and user MFA coverage; zero routine shared admin accounts,Unverified; obtain evidence
+Protect,5,Fail,Shared admin password; least privilege and reviews not demonstrated.,P04,Critical,100% privileged and user MFA coverage; zero routine shared admin accounts,Unverified; obtain evidence
+Protect,6,Pass,VLAN segmentation and maintained firewalls are in place.,P12,Validate / maintain,Annual audit and segmentation tests; corrective actions closed,Unverified; obtain evidence
+Protect,7,Pass,Basic security training is included in induction.,P09,Validate / maintain,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Protect,8,Fail,Shared admin password; privileged access roles are unclear.,P09,High,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Protect,9,Fail,Supplier security responsibilities are not assessed.,P06,High,100% critical suppliers assessed; remediation tracked,Unverified; obtain evidence
+Protect,10,Fail,Executive security responsibilities are not defined.,P09,High,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Protect,11,Fail,Physical security is strong but security roles need clarification.,P09,High,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Protect,12,Fail,Azure and M365 are used; encryption settings not verified.,P10,High,All critical datasets classified; DLP tests passed,Unverified; obtain evidence
+Protect,13,Fail,Encryption in transit has not been verified.,P10,High,All critical datasets classified; DLP tests passed,Unverified; obtain evidence
+Protect,14,Fail,Asset disposal and transfer procedures not described.,P10,High,All critical datasets classified; DLP tests passed,Unverified; obtain evidence
+Protect,15,Fail,BCP and DR testing exist; capacity management not demonstrated.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Protect,16,Fail,No DLP solution.,P10,High,All critical datasets classified; DLP tests passed,Unverified; obtain evidence
+Protect,17,Fail,Software and research data integrity checks not demonstrated.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,18,N/A,Assumed no internal development; confirm applicability.,P11,Confirm applicability,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,19,Pass,Standard Windows SOE is used for laptops.,P11,Validate / maintain,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,20,N/A,Formal change control not described.,P11,Confirm applicability,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,21,Fail,Regular backups are tested periodically.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,22,Pass,Strong physical controls; regulatory compliance not verified.,P13,Validate / maintain,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Protect,23,Fail,No documented secure data disposal process.,P12,High,Annual audit and segmentation tests; corrective actions closed,Unverified; obtain evidence
+Protect,24,Fail,No formal security improvement process.,P10,High,All critical datasets classified; DLP tests passed,Unverified; obtain evidence
+Protect,25,Fail,Security control reporting not described.,P15,High,Annual independent review; evidence-backed reassessment; accepted residual risks,Unverified; obtain evidence
+Protect,26,Fail,BCP exists; cyber response plan is not yet operationally validated.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Protect,27,Fail,DR testing occurs; cyber response exercises not demonstrated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Protect,28,Fail,Employee vetting is extensive; offboarding needs verification.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Protect,29,Pass,Qualys is used ad hoc; no formal program.,P09,Validate / maintain,100% mandatory training completion; policy approvals,Unverified; obtain evidence
+Protect,30,Fail,Maintenance logs not demonstrated; SaaS does not remove endpoint obligations.,P05,Critical,Monthly scan coverage >=95%; critical issues within approved SLA,Unverified; obtain evidence
+Protect,31,Fail,Remote maintenance approval and logging not demonstrated.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,32,Fail,No formal log review process demonstrated.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,33,Fail,Removable media restrictions not described.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Protect,34,Fail,Least functionality is not demonstrated by SaaS use alone.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,35,Fail,Palo Alto firewalls and VLANs protect network traffic.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Protect,36,Pass,,P12,Validate / maintain,Annual audit and segmentation tests; corrective actions closed,Unverified; obtain evidence
+Detect,2,Fail,No monitoring baseline or SIEM demonstrated.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,3,Fail,Defender alerts are handled ad hoc; no formal analysis process.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,4,Fail,No SIEM or central log correlation.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,5,Fail,No formal event impact assessment.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Detect,6,Fail,Alert thresholds are not documented.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,7,Fail,No formal network threat monitoring capability.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,8,Pass,Research facilities have 24/7 monitoring.,P12,Validate / maintain,Annual audit and segmentation tests; corrective actions closed,Unverified; obtain evidence
+Detect,9,Fail,Personnel activity monitoring not demonstrated.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,10,Pass,Microsoft Defender alerts are handled by IT.,P11,Validate / maintain,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Detect,11,Fail,Mobile code detection not specifically demonstrated.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Detect,12,Fail,No supplier activity monitoring demonstrated.,P06,High,100% critical suppliers assessed; remediation tracked,Unverified; obtain evidence
+Detect,13,Fail,No formal monitoring of unauthorised devices or software.,P11,High,Managed endpoint coverage >=98%; change approval samples,Unverified; obtain evidence
+Detect,14,Pass,"Qualys scans occur, but are ad hoc.",P05,Validate / maintain,Monthly scan coverage >=95%; critical issues within approved SLA,Unverified; obtain evidence
+Detect,15,Fail,Detection roles are not formally defined.,P08,Critical,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Detect,16,Fail,Detection compliance requirements not assessed.,P02,High,All high risks have owners and treatment dates; legal review,Unverified; obtain evidence
+Detect,17,Fail,Detection testing not demonstrated.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Detect,18,Fail,No formal alert escalation process.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Detect,19,Fail,No formal detection improvement process.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Respond,2,Fail,Response plan drafted previously; execution not demonstrated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,3,Fail,Draft plan defines roles; training and testing needed.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,4,Fail,Reporting thresholds not yet validated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,5,Fail,Draft plan includes information sharing; use not demonstrated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,6,Fail,Stakeholder coordination not tested.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,7,Fail,External threat information sharing not described.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Respond,8,Pass,IT responds to Defender alerts; limited coverage.,P08,Validate / maintain,"Azure, M365, endpoint, firewall and available SaaS logs onboarded; 24/7 escalation tested",Unverified; obtain evidence
+Respond,9,Fail,Formal incident impact analysis not demonstrated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,10,Fail,Forensic capability not demonstrated.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,11,Fail,Incident classification process not tested.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,12,Fail,Previous small breach reported; containment process not verified.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,13,Fail,Previous breach had minimal impact; mitigation process not verified.,P07,Critical,Approved plan; tabletop and tracked corrective actions,Unverified; obtain evidence
+Respond,14,Fail,Many severe vulnerabilities remain; no formal treatment process.,P05,Critical,Monthly scan coverage >=95%; critical issues within approved SLA,Unverified; obtain evidence
+Respond,15,Fail,Post-incident review process not demonstrated.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Respond,16,Fail,Response plan drafted; ongoing updates not demonstrated.,P14,High,Quarterly detection tests; response metrics and improvements,Unverified; obtain evidence
+Recover,2,Pass,Regular DR testing and documented continuity plans are in place.,P13,Validate / maintain,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Recover,3,Fail,Lessons learned from recovery tests not described.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Recover,4,Fail,Regular DR testing supports improvement; updates not verified.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Recover,5,Fail,Public relations recovery process not described.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Recover,6,Fail,Reputation recovery process not demonstrated.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence
+Recover,7,Fail,Recovery communications to executives not demonstrated.,P13,High,Annual cyber recovery exercise; RTO/RPO met for critical systems,Unverified; obtain evidence

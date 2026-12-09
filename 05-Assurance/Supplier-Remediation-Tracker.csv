@@ -1,0 +1,9 @@
+ID,Finding,Proposed rating,Required action,Evidence,Target from agreement,Supplier owner,Oscorp owner,Status,Residual rating
+S01,Governance,High,Appoint security owner and approve security program,Approved strategy and roles,90 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S02,Vulnerability management,High,Implement scanning and remediation process,Scan and closure reports,60 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S03,Penetration testing,High,Commission authorised independent testing,Report summary and retest,90 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S04,Monitoring,High,Establish central monitoring and escalation,Log coverage and alert test,90 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S05,Incident response,High,Approve plan and test notification,Plan and exercise report,60 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S06,IAM,High,Implement least privilege and access reviews,Role matrix and review evidence,60 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S07,Awareness,Medium,Introduce annual training,Completion records,120 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD
+S08,DLP,Medium,Assess and control sensitive transfers,DLP tests and exceptions,120 days,Supplier security lead (proposed),Procurement / research owner,Open,TBD

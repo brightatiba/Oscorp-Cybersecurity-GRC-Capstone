@@ -1,0 +1,11 @@
+ID,Risk event,Control gap,Business impact,Proposed owner,Likelihood 1-5,Impact 1-5,Proposed current rating,Program ID,Closure evidence,Score LxI,Target residual risk,Status
+R01,Unclear security accountability,No strategy or defined roles,Inconsistent decisions and unowned risk,CEO,4,4,High,P01,Approved strategy and RACI,16,TBD after treatment testing,Open
+R02,Account compromise,No MFA; shared admin password,Research disclosure or tampering,IT manager,5,5,Critical,P04,MFA coverage and named admin accounts,25,TBD after treatment testing,Open
+R03,Exploitation of known flaws,Ad-hoc Qualys scans; severe findings,System compromise or outage,IT manager,5,4,Critical,P05,Rescan and SLA records,20,TBD after treatment testing,Open
+R04,Undetected intrusion,No SIEM; reactive Defender alerts,Delayed containment and increased loss,IT manager,4,5,Critical,P08,Log onboarding and detection tests,20,TBD after treatment testing,Open
+R05,Poor crisis coordination,Draft plan not tested,Delayed recovery and reporting,CEO,4,4,High,P07,Approved plan and tabletop,16,TBD after treatment testing,Open
+R06,Supplier compromise,No formal TPRM; Supplier A gaps,Research data loss or service disruption,Research owner,4,5,Critical,P06,Supplier remediation and reassessment,20,TBD after treatment testing,Open
+R07,Sensitive data leakage,No classification or DLP,IP theft and reputation damage,Research owner,4,5,Critical,P10,Labels and DLP test evidence,20,TBD after treatment testing,Open
+R08,Incomplete asset visibility,Laptop-only inventory,Unmanaged assets missed by controls,IT manager,4,3,High,P03,Reconciled asset register,12,TBD after treatment testing,Open
+R09,Phishing and social engineering,Induction-only training,Credential theft or fraud,HR manager,4,4,High,P09,Training and reporting metrics,16,TBD after treatment testing,Open
+R10,Recovery failure,Backups tested but scope not verified,Extended outage or lost research,Research owner,3,5,High,P13,Critical service restore against RTO/RPO,15,TBD after treatment testing,Open
